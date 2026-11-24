@@ -1,0 +1,11 @@
+title: H3885G-FW26
+description: History 3885G Digital Research Methods with AI (2026-27)
+theme: jekyll-theme-minimal
+markdown: GFM
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+include:
+  - README.md
