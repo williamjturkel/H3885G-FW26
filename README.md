@@ -35,8 +35,8 @@ The course runs in four blocks of three classes, followed by a final class. Each
 **Block 1. Foundations: how AI works, how to prompt it, how to check it**
 
 - [Wk 01. Jan 7. How AI Models Work and Fail](<./Wk01>)
-- Wk 02. Jan 14. Prompting, Personas and Grounding
-- Wk 03. Jan 21. Verification (Assignment 1 released, teams announced)
+- [Wk 02. Jan 14. Prompting, Personas and Grounding](<./Wk02>)
+- [Wk 03. Jan 21. Verification](<./Wk03>) (Assignment 1 released, teams announced)
 
 **Block 2. Digital sources: print, images, audio, video and structured data**
 
