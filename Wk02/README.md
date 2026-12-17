@@ -139,7 +139,7 @@ Find people near you with the other two personas.
 
 ## Try it
 
-1. Open [Gemini Notebook](https://notebooklm.google.com) and create a **new notebook**. Call it `Altair` (you will use it again next week).
+1. Open [Gemini Notebook](https://notebook.google.com) and create a **new notebook**. Call it `Altair` (you will use it again next week).
 2. Add all four sources from the table at the top of this page. Use **Add source > Drive** and pick the files from the course sources folder. If that does not work, download the files from the folder and upload them instead.
 3. Ask the same question you asked Gemini cold last week:
 
@@ -182,12 +182,12 @@ Check every quote against the letter. Are they exact?
 
 ## Try it: a long source
 
-Now open `byte-magazine-1975-09.txt` (the whole first issue of *BYTE*) and copy **all** of it. Start a new chat in Gemini and paste this prompt, then the whole issue:
+Now try giving plain Gemini the whole first issue of *BYTE* (`byte-magazine-1975-09.txt`). Start a new chat in Gemini, paste this prompt, and then either paste all of the text or attach `byte-magazine-1975-09.txt` as a file (watch whether Gemini converts a long paste into an attachment or rejects it):
 
 ```
 List every article in this magazine issue in order, with its title and author.
 
-[paste the whole issue here]
+[paste or attach the whole issue here]
 ```
 
 Then ask the same question in your `Altair` notebook, which already has *BYTE* no. 1 as a source.
@@ -196,7 +196,7 @@ Then ask the same question in your `Altair` notebook, which already has *BYTE* n
 
 Compare both lists with the table of contents in the page images of the issue on the Internet Archive.
 
-- Did plain Gemini accept the whole issue? Did it warn you if it could not?
+- Did plain Gemini accept the whole issue? Did it warn you if it cut part of it off?
 - Which list is more complete? Which articles near the **end** of the issue are missing?
 
 ## Compare with your neighbours
@@ -217,7 +217,7 @@ We make two lists together:
 - **Better prompts get better answers,** and the five-part checklist tells you what to add when an answer disappoints you.
 - **A persona is a lens, not a licence.** A persona that invents a detail "in character" is still inventing it.
 - **Grounding narrows the model to your sources,** but a citation only shows where the model looked, not that it read correctly. Click the citation.
-- **Free Gemini can only hold about 50 pages at once.** Long sources belong in Gemini Notebook, and the model will not always tell you when it has run out of room.
+- **Free Gemini can only hold about 50 pages at once.** Long sources belong in Gemini Notebook (which retrieves passages across dozens of files)—and in Block 2 we will add **Google AI Studio**, which holds roughly a million tokens in view at once. The model will not always tell you when it has run out of room.
 
 Next week: verification. How to prove that a claim is true, false or unsupported, and why AI can draft a check but cannot sign it off.
 

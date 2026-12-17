@@ -62,7 +62,7 @@ Your peer ranking mark (out of 5) comes from how your teammates ranked you, comp
 
 ## Submitting work
 
-- Everything you hand in is a single **Markdown** file (`.md`). If you write in Google Docs, use **File > Download > Markdown (.md)**.
+- Everything you hand in is a single **Markdown** file (`.md`). If you write in Google Docs, use **File > Download > Markdown (.md)** and open the downloaded file to check that any tables survived cleanly. You can also draft or preview Markdown directly in **Gemini Canvas** or any plain-text editor.
 - Each assignment page gives you a template with fixed headings. Use it as is.
 - **Do not put your name, email, student number or anything else that identifies you inside the file.** Each assignment page tells you how to name the file.
 - Submissions are read by me and may also be read by AI tools that help me grade. That is why they must be in Markdown and contain no identifying information. My grade is always final.

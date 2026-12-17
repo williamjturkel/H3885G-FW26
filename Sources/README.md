@@ -35,13 +35,15 @@ Because identifiers are unique, you and the AI tools you use can always say exac
 
 > `[hcc0101, p. 1]` or `[1984_1984_Apple_a.mp4, 0:52]`
 
+A practical detail about page numbers: on the Internet Archive, web addresses end in a **scan number** like `/page/n33`, which counts from the first scanned image (`n0`) and often differs from the printed page number on the magazine page. Use the **printed page number** (`p. 36`) when one is visible, and the **scan number** (`n33`) when pages are unnumbered. In claim ledgers, include the scan number or direct `/page/nNN` link so any reader can jump straight to the right page.
+
 ## Kinds of file you will meet
 
 | Kind | What it is | Watch out for |
 |---|---|---|
 | Page images and scanned PDFs | Pictures of the original pages | The real authority, but large and slow, and AI can misread them |
 | OCR text (`.txt`) | Text a computer extracted from the page images | Small and easy to give to AI, but full of errors: wrong letters, jumbled columns, ads mixed into articles |
-| Audio and video | Recordings of radio shows, TV episodes and ads | Free Gemini only takes short clips |
+| Audio and video | Recordings of radio shows, TV episodes and ads | Free Gemini takes short clips (about 5 min video / 10 min audio); Google AI Studio handles much longer recordings |
 | Transcripts | Machine-made text of what was said | Often wrong in ways that sound plausible |
 
 Part of what this course teaches is that **OCR text and transcripts are sources with their own errors**, not neutral copies of the original. When it matters, check against the page image or the recording.

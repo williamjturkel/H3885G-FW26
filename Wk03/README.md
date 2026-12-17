@@ -19,7 +19,7 @@ You have seen AI invent facts, and you have seen that sources and citations help
 | 80-100 | Cycle 4. Can AI check AI? |
 | 100-110 | Debrief, and Assignment 1 |
 
-You need your **`Altair` notebook** from last week. If you do not have one, make it now: open [Gemini Notebook](https://notebooklm.google.com), create a notebook called `Altair`, and add these four files from the course sources folder: `197501-popular-electronics_altair.txt`, `hcc0101.txt`, `hcc0201.txt` and `byte-magazine-1975-09.txt`.
+You need your **`Altair` notebook** from last week. If you do not have one, make it now: open [Gemini Notebook](https://notebook.google.com), create a notebook called `Altair`, and add these four files from the course sources folder: `197501-popular-electronics_altair.txt`, `hcc0101.txt`, `hcc0201.txt` and `byte-magazine-1975-09.txt`.
 
 # Opening: The Verification Ladder (8 Min)
 
@@ -43,7 +43,7 @@ Every claim you check gets one of four statuses:
 
 ## Pointing to the page
 
-A good check says exactly where the evidence is. On the Internet Archive, open the item, go to the page, and copy the web address from your browser. It ends in something like `/page/n3`. That address takes anyone straight to the same page. In your notes you can write it short, like `hcc0101, n3`.
+A good check says exactly where the evidence is. On the Internet Archive, open the item, go to the page, and copy the web address from your browser. It ends in a **scan number** like `/page/n3`, which counts from the first scanned image (`n0`) and often differs from the **printed page number** on the page itself. In your prose, cite the printed page number when visible (`[hcc0101, p. 1]`) or the scan number when unnumbered (`[hcc0101, n3]`). In a claim table, record the printed page and the scan number (or full `/page/nNN` link) so anyone can jump straight to the exact image.
 
 # Cycle 1. Claim by Claim (25 Min)
 

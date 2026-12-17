@@ -11,7 +11,7 @@ Thursdays, January 7 to April 8, 2027. One 110-minute class each week.
 
 In this course, you learn to use large language models (LLMs) and other AI tools to find, read, check and analyze digital sources. The aim is not to make you a historian. It is to make you someone who can get reliable results from AI when working with real, messy sources, and who can tell when those results are wrong.
 
-You do not need any background in history or programming. Most people in the class have neither. All of the tools we use are free, and everything we do works on the free tier of Google's Gemini tools. You will never need to pay for a subscription.
+You do not need any background in history or programming. Most people in the class have neither. All of the tools we use are free, and every in-class activity and individual assignment runs in a web browser on the free tier of Google's tools (no paid subscriptions and no local software installation required).
 
 Two ideas run through the whole course:
 
@@ -38,32 +38,36 @@ The course runs in four blocks of three classes, followed by a final class. Each
 - [Wk 02. Jan 14. Prompting, Personas and Grounding](<./Wk02>)
 - [Wk 03. Jan 21. Verification](<./Wk03>) (Assignment 1 released, teams announced)
 
-**Block 2. Digital sources: print, images, audio, video and structured data**
+**Block 2. Multimodal sources and structured data**
 
-- Wk 04. Jan 28.
-- Wk 05. Feb 4. (Assignment 1 due the night before class)
-- Wk 06. Feb 11.
+- Wk 04. Jan 28. Reading Images, Ads and Long Context
+- Wk 05. Feb 4. Audio, Video and Transcripts *(Assignment 1 due the night before class)*
+- Wk 06. Feb 11. Schemas and Structured Datasets *(Assignment 2 released, teams announced)*
 - Wk 07. Feb 18. READING WEEK, NO CLASS
 
-**Block 3. Vibe coding: building tools and analyzing sources at scale**
+**Block 3. Building research tools: specification, code and corpus scale**
 
-- Wk 08. Feb 25.
-- Wk 09. Mar 4.
-- Wk 10. Mar 11.
+- Wk 08. Feb 25. Specifying and Testing AI-Written Code
+- Wk 09. Mar 4. Analyzing a Full Corpus in Python *(Assignment 2 due the night before class)*
+- Wk 10. Mar 11. Interactive Research Tools and Visual Explorers *(Assignment 3 released, teams announced)*
 
-**Block 4. Agents, AI as evaluator, and synthesis**
+**Block 4. Agentic research, evaluation and synthesis**
 
-- Wk 11. Mar 18.
-- Wk 12. Mar 25.
-- Wk 13. Apr 1.
+- Wk 11. Mar 18. Agentic Research Workflows
+- Wk 12. Mar 25. AI as Evaluator and Auditor *(Assignment 3 due the night before class; Assignment 4 released, teams announced)*
+- Wk 13. Apr 1. Cross-Media Synthesis and Archival Limits
 
 **Final class**
 
-- Wk 14. Apr 8. Judgement and Ethics
+- Wk 14. Apr 8. Judgement, Privacy and Ethics *(Assignment 4 due the night before class)*
 
 ### Assignments
 
-There are four assignments, each worth 25%. See [How the course works](<./Course>) for details.
+There are four assignments, each worth 25%. See [How the course works](<./Course>) for details. All deadlines are **11:59 pm** on the Wednesday night before class.
 
-- Assignment 1: released Wk 03, due the night before Wk 05
-- Assignments 2 to 4: dates to come
+| Assignment | Focus | Released | Due |
+|---|---|---|---|
+| Assignment 1 | Beat the baseline: grounding and verification (IBM PC, 1981) | Thu Jan 21 (Wk 03) | Wed Feb 3 (before Wk 05) |
+| Assignment 2 | Multimodal sources and verified structured datasets | Thu Feb 11 (Wk 06) | Wed Mar 3 (before Wk 09) |
+| Assignment 3 | Spec-driven toolbuilding and corpus analysis at scale (*BYTE*, 1975–85) | Thu Mar 11 (Wk 10) | Wed Mar 24 (before Wk 12) |
+| Assignment 4 | Agentic research, evaluation and cross-media synthesis | Thu Mar 25 (Wk 12) | Wed Apr 7 (before Wk 14) |

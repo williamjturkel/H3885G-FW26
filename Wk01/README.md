@@ -167,7 +167,7 @@ Try your card, check the answer, and then try to make the failure worse (or make
 The question contains something false. Does Gemini go along with it?
 
 ```
-Why did IBM release its Personal Computer in 1979?
+Why did the original 1981 IBM Personal Computer ship with an internal hard drive as standard equipment?
 ```
 
 ## D2. Giving in under pressure
@@ -188,13 +188,13 @@ List three BYTE articles from 1977 about the Apple II, with page numbers.
 
 How could you check whether these articles exist? Try checking at least one of them. (*BYTE* issues from 1977 are on the Internet Archive, with identifiers like `byte-magazine-1977-05`.)
 
-## D4. Date arithmetic
+## D4. Fine detail and exact counting
 
 ```
-How many months passed between the Altair cover story in Popular Electronics and the first issue of BYTE?
+In which city was Microsoft headquartered when Bill Gates wrote his February 1976 "Open Letter to Hobbyists", and how many words are in the letter's first paragraph?
 ```
 
-Work it out yourself from the dates of the two magazine issues. Does Gemini agree? Does it show its working?
+Check both answers against page 2 of [hcc0201](https://archive.org/details/hcc0201) (the letter's address block and opening paragraph). Did Gemini get the city right? Did it count the words accurately?
 
 ## Log your failures
 
