@@ -52,13 +52,13 @@ You learn in this course mostly by trying things, getting a grade, and trying so
 At the end of each assignment, you privately rank your teammates from most to least helpful to the team's output.
 
 1. Go to the peer ranking app (link posted on OWL when each assignment closes).
-2. Log in with your Western username and a password.
-3. Drag your teammates' usernames into order, from most helpful at the top to least helpful at the bottom.
-4. Click **Submit**.
+2. Sign in with your Western username and your personal 6-character access code (posted privately on OWL).
+3. Drag your teammates into order—or use the **▲ / ▼** buttons—from most helpful at the top to least helpful at the bottom.
+4. Tick the confirmation box and click **Submit**.
 
-That is all. You do not fill in a spreadsheet or follow any other instructions. Your rankings are private. Nobody on your team will see how you ranked them.
+That is all. You do not fill in a spreadsheet or follow any other instructions. Your rankings are private. Nobody on your team will see how you ranked them. You may update and re-submit before the deadline.
 
-Your peer ranking mark (out of 5) comes from how your teammates ranked you, compared with everyone else in the class. The student ranked highest gets 5, and the lowest gets 2.5, with ties allowed. I may adjust marks slightly based on what I see of your teamwork and contribution in class. **If you do not submit your ranking, you lose marks yourself.** Your teammates are not affected.
+Your peer ranking mark (out of 5) comes from how your teammates ranked you, normalized for team size and compared with everyone else in the class. A student ranked first alone gets **5** (students tied for first get slightly less than 5). Because teamwork tends to slacken over the semester, the lowest mark in the class steps down across the four assignments: **3.0** on Assignment 1, **2.7** on Assignment 2, **2.4** on Assignment 3, and **2.1** on Assignment 4. I may adjust marks slightly based on what I see of your teamwork and contribution in class. **If you do not submit your ranking, 0.25 is deducted from your calculated peer mark.** Your teammates are not affected.
 
 ## Submitting work
 
