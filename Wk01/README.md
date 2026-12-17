@@ -194,7 +194,7 @@ How could you check whether these articles exist? Try checking at least one of t
 In which city was Microsoft headquartered when Bill Gates wrote his February 1976 "Open Letter to Hobbyists", and how many words are in the letter's first paragraph?
 ```
 
-Check both answers against page 2 of [hcc0201](https://archive.org/details/hcc0201) (the letter's address block and opening paragraph). Did Gemini get the city right? Did it count the words accurately?
+Check both answers against page 2 of [hcc0201](https://archive.org/details/hcc0201) (the letter's opening paragraph and closing address). Did Gemini get the city right? Did it count the words accurately?
 
 ## Log your failures
 
