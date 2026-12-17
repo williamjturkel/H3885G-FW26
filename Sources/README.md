@@ -24,6 +24,16 @@ The index spreadsheet lists every item with its title, date, type, and a link to
 
 **Please do not repost these files anywhere public.** The Internet Archive makes them available to read, but that does not give us permission to redistribute them. If you need to point someone to a source, link to the original on the Internet Archive.
 
+### For instructors and self-learners reusing this course
+
+Because the course does not redistribute copyrighted scans or recordings in this public repository, you can rebuild the exact same local source folders directly from the Internet Archive using the zero-copyright manifest and Python script in this folder (standard library only, polite rate-limiting):
+
+```bash
+python3 Sources/fetch_sources.py --slice wk01-03 --dest ./H3885G-FW26-Sources
+```
+
+Pass `--slice all` to fetch Weeks 1–3 and the Assignment 1 source slices, or `--dry-run` to preview without downloading. See [sources_manifest.json](<./sources_manifest.json>) and [fetch_sources.py](<./fetch_sources.py>).
+
 ## File names and citing
 
 Every file is named by its **Internet Archive identifier**, the unique name that appears in the item's web address. For example:
