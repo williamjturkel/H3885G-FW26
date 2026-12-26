@@ -36,7 +36,7 @@ Last week's failure log is full of short, casual prompts. A prompt that tells th
 | Part | What it does | Example |
 |---|---|---|
 | **Role** | Who the model should act as | "You are a research assistant." |
-| **Task** | What to do | "Summarise this newsletter." |
+| **Task** | What to do | "Summarise this newsletter" |
 | **Context** | Who it is for, and why | "for a reader who knows nothing about early computers" |
 | **Constraints** | Rules it must follow | "Use only the newsletter. Write 'not stated' if something is missing." |
 | **Format** | What the answer should look like | "Five bullet points, each with a short quote." |
