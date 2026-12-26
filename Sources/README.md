@@ -4,7 +4,7 @@
 
 ## The course collection
 
-All semester we use sources about the personal computer from 1975 to 1985, drawn from the [Internet Archive](https://archive.org). The collection includes:
+All semester we use sources about the personal computer dated from 1975 to 1985, drawn from the [Internet Archive](https://archive.org). The collection includes:
 
 - **Magazines and newsletters**, such as *Popular Electronics*, *BYTE*, *PC Magazine* and the Homebrew Computer Club newsletter
 - **Manuals and product literature**, such as technical references, brochures and product sheets
