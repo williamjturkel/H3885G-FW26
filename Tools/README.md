@@ -16,7 +16,7 @@ If you already pay for an AI subscription, or if members of your team install fr
    - [Google AI Studio](https://aistudio.google.com)
    - [Google Colab](https://colab.research.google.com)
 4. **Check that you can sign in to Microsoft Teams** with your Western account. You will use it for teamwork.
-5. **Bring a laptop** to every class. A Chromebook, Mac or Windows laptop all work because every in-class tool runs in the browser. A tablet works for some activities but not all. A phone is not enough.
+5. **Bring a laptop** to every class. A Chromebook, Mac, Windows or Linux laptop all work because every in-class tool runs in the browser. A tablet works for some activities but not all. A phone is not enough.
 
 ## The core browser tools
 
