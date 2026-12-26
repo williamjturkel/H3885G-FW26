@@ -32,7 +32,7 @@ To do better than a B, you have to get better results out of AI than AI gets on 
 
 ### Using AI
 
-You may use AI for any part of your work, including the writing. You do not need to declare, describe or justify how you used it. There are no AI-use statements in this course.
+You may use AI for any part of your work, including the writing. You do not need to declare, describe or justify how you used it. Other than that, there are no AI-use statements in this course.
 
 What you hand in is yours, though. You are accountable for every claim in it, whoever or whatever wrote it. A confident claim that turns out to be false costs you more than an honest "I could not confirm this."
 
