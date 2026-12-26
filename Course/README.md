@@ -26,9 +26,9 @@ There are four assignments, each worth 25% of your final grade. Each one has thr
 
 ### How grades work in this course
 
-Every team gets exactly the same task, so results can be compared fairly. Before each assignment, I run the task once with AI alone, using a plain prompt and no extra effort. **That AI-alone result is a B+.** If you hand in what AI can do by itself this week, that is roughly the grade you can expect.
+Every team gets exactly the same task, so results can be compared fairly. Before each assignment, I run the task once with AI alone, using a plain prompt and no extra effort. **That AI-alone result is a B.** If you hand in what AI can do by itself this week, that is roughly the grade you can expect.
 
-To do better than a B+, you have to get better results out of AI than AI gets on its own, and better than your classmates get. That might mean better prompts, better sources, better checking, a cleverer method, or something nobody else thought of. Teams compete with each other for grades, so I am not worried about teams copying each other: to get ahead, you have to find something that works better.
+To do better than a B, you have to get better results out of AI than AI gets on its own, and better than your classmates get. That might mean better prompts, better sources, better checking, a cleverer method, or something nobody else thought of. Teams compete with each other for grades, so I am not worried about teams copying each other: to get ahead, you have to find something that works better.
 
 ### Using AI
 
