@@ -27,6 +27,7 @@ The topic is a testbed. It gives us real sources in many formats (scanned print,
 - [How the course works](<./Course>): classes, assignments, teams, grading and peer ranking
 - [Tools and setup](<./Tools>): what to sign up for before the first class
 - [Sources](<./Sources>): the course collection and how to cite it
+- [GitHub repository](https://github.com/williamjturkel/H3885G-FW26): course source files, fetch script and revision history
 
 ### Schedule
 
