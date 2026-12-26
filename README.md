@@ -9,9 +9,9 @@ Thursdays, January 7 to April 8, 2027. One 110-minute class each week.
 
 ### Course Description
 
-In this course, you learn to use large language models (LLMs) and other AI tools to find, read, check and analyze digital sources. The aim is not to make you a historian. It is to make you someone who can get reliable results from AI when working with real, messy sources, and who can tell when those results are wrong.
+In this course, you learn to use large language models (LLMs) and other AI tools to find, read, check and analyze digital sources. Although you will learn some historical methods, the aim is not to make you a historian. It is to make you someone who can get reliable results from AI when working with real, messy sources, and who can tell when those results are wrong.
 
-You do not need any background in history or programming. Most people in the class have neither. All of the tools we use are free, and every in-class activity and individual assignment runs in a web browser on the free tier of Google's tools (no paid subscriptions and no local software installation required).
+You do not need any background in history or programming. Many people in the class have neither. All of the tools we use are free, and every in-class activity and individual assignment runs in a web browser on the free tier of Google's tools (no paid subscriptions and no local software installation required). You will need a Gmail address.
 
 Two ideas run through the whole course:
 
@@ -36,7 +36,7 @@ The course runs in four blocks of three classes, followed by a final class. Each
 
 - [Wk 01. Jan 7. How AI Models Work and Fail](<./Wk01>)
 - [Wk 02. Jan 14. Prompting, Personas and Grounding](<./Wk02>)
-- [Wk 03. Jan 21. Verification](<./Wk03>) (Assignment 1 released, teams announced)
+- [Wk 03. Jan 21. Verification](<./Wk03>) *(Assignment 1 released, teams announced)*
 
 **Block 2. Multimodal sources and structured data**
 
