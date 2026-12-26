@@ -44,7 +44,7 @@ You learn in this course mostly by trying things, getting a grade, and trying so
 
 - Teams of 6 or 7 are formed **at random for each assignment**, so you will work with different people each time. Each assignment stands on its own.
 - Teams are announced through **OWL** when each assignment is released.
-- Teams work together in **Microsoft Teams**, using your Western account. When your team is announced, one person starts a group chat in Microsoft Teams with everyone on the team. Use it for planning, sharing drafts and keeping track of who is doing what.
+- Teams work together in **Microsoft Teams**, using your Western account. When your team is announced, you will have a private channel in Microsoft Teams with everyone on the team. Use it for planning, sharing drafts and keeping track of who is doing what.
 - You can share files with your team any way that works for you (Microsoft Teams, OneDrive or Google Drive).
 
 ## Peer ranking
