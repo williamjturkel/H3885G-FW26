@@ -30,6 +30,8 @@ When you use Gemini in class, note which **mode** or **model** it says it is usi
 
 [notebook.google.com](https://notebook.google.com) (formerly called NotebookLM; the old address redirects here). You make a notebook, add sources to it (files, links, or files straight from Google Drive), and ask questions. It answers from your sources and shows citations you can click to see the passage it used. It can also generate Study Guides, Reports, Mind Maps, Audio Overviews and Video Overviews—all of which still need to be checked against the sources. We use it from Week 2 onward to "ground" AI answers in a specific set of sources.
 
+> **Adding files from our shared Drive folder:** Click **Add sources > Drive**, switch to the **Shared with me** tab, and open **`H3885G-FW26 Sources`**. All `.txt` files, `.csv` files and Google Sheets import directly from there. Video files (`.mp4`) and `.json` manifests do not appear in the Drive picker: if you need an `.mp4` in Gemini Notebook (or Gemini), download it to your laptop first and upload it locally (Notebook imports `.mp4` as an audio source). If you download the whole folder as a zip, use the `.csv` index rather than the converted `.xlsx` file (and rename any `.json` file to `.txt` if you ever want to upload it).
+
 ### Google AI Studio
 
 [aistudio.google.com](https://aistudio.google.com). Google's browser-based builder workspace for Gemini. Unlike the regular Gemini chat app, free-tier AI Studio offers a **~1-million-token context window**, explicit **system instructions**, **structured JSON output**, native handling of long audio/video and large PDFs, **Build mode** for prototyping small interactive web apps, and **free Gemini API keys** (no credit card required). We use it from Block 2 onward.

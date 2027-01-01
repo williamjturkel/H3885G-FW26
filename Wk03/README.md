@@ -103,7 +103,7 @@ The source is Apple's famous "1984" TV ad, which introduced the Macintosh. It is
 Make three versions of what is said in the ad:
 
 1. **The machine transcript.** Open `1984_1984_Apple_a_transcript.txt`.
-2. **A Gemini transcript.** Start a new chat in Gemini, attach the video file (download it from the course folder first if you need to), and paste this prompt:
+2. **A Gemini transcript.** Download `1984_1984_Apple_a.mp4` from the course folder to your laptop first (video `.mp4` files are hidden in Google's Drive file picker), start a new chat in Gemini, upload the downloaded video file, and paste this prompt:
 
 ```
 Transcribe every word spoken in this video, exactly as spoken. Put each new speaker or new sentence on its own line. Mark anything you cannot hear clearly as [unclear].

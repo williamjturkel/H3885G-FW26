@@ -140,7 +140,7 @@ Find people near you with the other two personas.
 ## Try it
 
 1. Open [Gemini Notebook](https://notebook.google.com) and create a **new notebook**. Call it `Altair` (you will use it again next week).
-2. Add all four sources from the table at the top of this page. Use **Add source > Drive** and pick the files from the course sources folder. If that does not work, download the files from the folder and upload them instead.
+2. Add all four `.txt` sources from the table at the top of this page. Click **Add sources > Drive**, switch to the **Shared with me** tab, open **`H3885G-FW26 Sources`**, and select the four `.txt` files. (If you prefer, you can also download them to your laptop and upload them locally.)
 3. Ask the same question you asked Gemini cold last week:
 
 ```
